@@ -5,4 +5,4 @@
 - [x] Keep `go-build` as `go build -o /dev/null ./...` (cmdrun collision).
 - [x] `golangci-lint` left root-only; multi-module-lint follow-up noted (blocked by lint-cleanup).
 - [x] Fix arpscan CI breakage: it imports `gopacket/pcap` (cgo), so the ubuntu runner needs `libpcap-dev` (present on macOS, hence green locally). Added a `matrix.module == 'arpscan'` step installing `libpcap-dev` to each go job.
-- [ ] Trial push; confirm build/vet/test are green for all 6 modules (matrix cells). → pending PR CI.
+- [x] Trial push; confirm build/vet/test are green for all 6 modules (matrix cells). → green on PR #6 (arpscan needed `libpcap-dev`); merged.
